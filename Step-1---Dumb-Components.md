@@ -52,6 +52,28 @@ The only thing we're going to be messing with in scripts is templates and props.
 
 Lastly, you'll see that we're given a blank style tag with `lang=scss` and the `scoped` keyword. This does 2 wonderful things.
 
+#### Preprocessor Support
+ 
 First off, without a single bit of work, you can now write Sass inside of this style tag. If you were to install a Less loader, you could write some components in Sass and others in Less, and the application wouldn't care. 
 
-The `scoped` keyword is even more magical. When this scoped mode is active, Vue creates a  
+#### Component Scoped Styles
+
+The `scoped` keyword is even more magical. When this scoped mode is active, Vue creates a hash for each style, and applies that hash to the tag with the matching class name.
+
+Now instead of just `.Link` as the selector, Vue uses `.Link[data-v-1baa349f]`. At the same time Vue adds this data attribute to the markup as well `<a class="Link" data-v-1baa349f="">`. This greatly reduces the change of one component's styles affecting another. We no longer need to use classes like `.Link-icon` because `.icon` in the Link won't have any effect on the `.icon` in the Button.
+
+```
+.Link {
+  color: get-color(secondary);
+}
+```
+
+We'll keep things simple and add just a single color style to this link. We're using a function coming from our utilities file that will return the secondary color from our color palette. 
+
+## That's it!
+
+We covered a ton of important topics:
+
+- Yeoman Scaffolding
+- Single File Vue Components
+- Template tags with v-bind, slot and 
