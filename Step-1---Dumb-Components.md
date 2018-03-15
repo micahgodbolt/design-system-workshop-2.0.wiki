@@ -11,8 +11,10 @@ npm run scaffold Link
 This will create a `Link.vue`, and `Link.stories.js` file in a Link folder in our components folder. Straight away you'll see that Storybook is able to render the new component file.
 
 ## Looking over Link.vue
+A Vue file is unique in that it contains everything your component needs to exist: Markup, JavaScript and Styles. 
 
-Inside of the template tags we'll add the following Vue flavored template
+### Template Tag
+Inside of the template tags we'll add the following Vue flavored template.
 
 ```
 <a class="Link" :href="href"> <slot/> </a>
@@ -33,5 +35,23 @@ Lastly the `<slot/>` element denotes the placeholder of where the child content 
 ```vue
 <Link text="Hello" />
 ```
+### Script Tag
+Jump down to the script tag and we can tell this component what type of data to expect.
 
+```
+export default {
+  props: ["href"]
+};
+```
 
+Export default means that this component is the default code exported from this file. You can provide a fixed `name` value here as well, but we're going to leave it out to keep things flexible. 
+
+The only thing we're going to be messing with in scripts is templates and props. Our link doesn't use any external templates so we only need to add our prop/s array. If you decided that the content of the tag should be a prop as well, you'd write `props: ["href", "text"]`.
+
+### Styles Tag
+
+Lastly, you'll see that we're given a blank style tag with `lang=scss` and the `scoped` keyword. This does 2 wonderful things.
+
+First off, without a single bit of work, you can now write Sass inside of this style tag. If you were to install a Less loader, you could write some components in Sass and others in Less, and the application wouldn't care. 
+
+The `scoped` keyword is even more magical. When this scoped mode is active, Vue creates a  
