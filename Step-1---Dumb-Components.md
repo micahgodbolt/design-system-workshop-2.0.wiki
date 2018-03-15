@@ -28,7 +28,7 @@ Lastly the `<slot/>` element denotes the placeholder of where the child content 
 
 ```vue
 <template>
-  <a class="Link" :href="href"> {text} </a>
+  <a class="Link" :href="href"> {{text}} </a>
 <template />
 ```
 
@@ -70,10 +70,49 @@ Now instead of just `.Link` as the selector, Vue uses `.Link[data-v-1baa349f]`. 
 
 We'll keep things simple and add just a single color style to this link. We're using a function coming from our utilities file that will return the secondary color from our color palette. 
 
+## Adding Link to our application
+
+Now that we have a component, lets add it to our application.
+
+Back in `App.vue` we first need to import our new component:
+
+```
+import myLink from "design-system/src/components/Link/Link.vue";
+```
+
+You'll notice I'm importing the link as `myLink`. This name-spacing is done to make sure that none of our components conflict with default HTML elements. You can include this name-spacing into your folder and filenames as well if you prefer, but I prefer to let our Link simply be called Link.
+
+Next we need to update the component object in our App.vue (it's just one big Vue Single File Component after all).
+
+```
+components: {
+  myLink
+}
+```
+
+Lastly we can add our component into the template footer tag!
+
+```
+<p>Frontend Masters</p>
+<p>Design System Workshop</p>
+<p>With Micah Godbolt</p>
+<p><myLink href="https://twitter.com/micahgodbolt"> @micahgodbolt </myLink></p>
+<p><myLink href="https://github.com/micahgodbolt/design-system-workshop-2.0"> Github </myLink></p>
+```
+
+We'll eventually turn this into a component, but for now this demonstrates the full process of creating a component and seeing it rendered in our app.
+
 ## That's it!
 
 We covered a ton of important topics:
 
 - Yeoman Scaffolding
 - Single File Vue Components
-- Template tags with v-bind, slot and 
+- Template tags with v-bind shorthand, slot and text interpolation
+- Script tags with components and props
+- Style tags with preprocessor support and scoped styles
+- Importing components into other files
+- Name spacing components to prevent conflicts with HTML elements
+- Using components in our App template
+
+## Exercise
