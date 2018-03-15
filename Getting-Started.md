@@ -7,7 +7,7 @@
 
 ## Computer setup
 
-- Current version of Node/NPM
+- Current version of [Node/NPM](https://nodejs.org/en/)
 - [Vue Chrome Dev Tools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
 - [Vue Firefox Dev Tools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
 
