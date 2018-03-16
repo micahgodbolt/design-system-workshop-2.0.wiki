@@ -10,3 +10,4 @@
   - on hover background is primary with 10 darkness
   - on active background is secondary
 
+Button will be used by the next component we make, so don't worry about importing it into the App.vue file yet.
