@@ -1,0 +1,6 @@
+- Scaffold a Title component
+- Add an H1 tag to the template
+- Either place a `<slot/>` tag between the H1 tags, or add a text prop and place `{{text}}` between the H1s
+- The Title's color will be `primary`, font-size 4, and text is centered
+- Add the Title component to App.vue as `myTitle`, register the component in `components` object
+- Replace the H1 with our Title component and pass in the text `Todo App` however you have it designed
