@@ -1,6 +1,12 @@
-- Scaffold a Title component
-- Add an H1 tag to the template
-- Either place a `<slot/>` tag between the H1 tags, or add a text prop and place `{{text}}` between the H1s
-- The Title's color will be `primary`, font-size 4, and text is centered
-- Add the Title component to App.vue as `myTitle`, register the component in `components` object
-- Replace the H1 with our Title component and pass in the text `Todo App` however you have it designed
+- Scaffold a Button component
+- Add an `<button>` tag with class of `Button` to the template
+- Add a click event handler and emit a `click` event.
+- Add the following styles
+  - background, primary
+  - color, inverted text
+  - no border
+  - font size 1
+  - padding, spacing size -1
+  - on hover background is primary with 10 darkness
+  - on active background is secondary
+
