@@ -30,3 +30,24 @@ By creating a quick "input" method set to the provided `action()` method, I can 
 
 This addition is really helpful when originally creating the component, or debugging it in the future.
 
+## Screener.io
+
+[Screener](https://screener.io/) is a company that provides visual regression testing services, and their product integrates beautifully with Storybook. If you stories written for your components, you already have everything you'd need to run Screener tests on them. 
+
+Screener also offers a [set of APIs](https://screener.io/v2/docs/test-interactions) that allow you to interact with the rendered components so that you can visually test various states such as hover, click, or text input. These tests can also be applied as a decorator, which means that every component in that story will run the same tests.
+
+```
+.addDecorator((storyFn) => {
+    const story = storyFn();
+    story.steps = new Steps()
+      .snapshot('default', { cropTo: '.Textfield' })
+      .hover('.Textfield')
+      .snapshot('hover', { cropTo: '.Textfield' })
+      .setValue('input', 'Enter Text In Input')
+      .snapshot('text', { cropTo: '.Textfield' })
+      .end()
+    return story;
+  })
+```
+
+With this code in place, both of the Textfield variants will be tested at their base state, on hover, and after imputing text into the input. We can also crop the test to only include specific selectors on the page. 
