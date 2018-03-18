@@ -13,7 +13,7 @@ Why don't we just stick with primitive controls and never worry about combining 
 
 After starting with our obligatory `$ npm run scaffold TodoItem` we can start pulling in the components that we are going to be combining. This is a pretty simple composite, but now that we've established it, we can continue to improve it over time as we add more functionality.
 
-```
+```js
 import myButton from "../Button/Button.vue";
 import myTextfield from "../Textfield/Textfield.vue";
 
@@ -29,13 +29,12 @@ You'll notice we have a single prop being passed into this component, a singular
 
 Here are things we know a Todo should be able to do.
 
-1. Render a todo item
+1. Render a todo item that includes a todo title
 2. Inform the parent when new text has been entered
-3. Emit an event when the enter key has been pressed
-4. Indicate when focus leaves the input (blur)
-5. Signal that the delete button has been pressed
+3. Indicate when editing has finished
+4. Signal that the todo wants to be delted
 
-Note that none of these callbacks/emits actually DO anything. They just tell the parent that something happened, and the parent can decide how to act upon that information.
+Note that none of these callbacks/emits actually DO anything. They just tell the parent that they want something to happen, and the parent can decide how to achieve that goal.
 
 
 So here's how the markup will look.
@@ -43,8 +42,8 @@ So here's how the markup will look.
 ```vue
   <div class="TodoItem">
     <myTextfield
-      :value="todo.title"
       variant="edit"
+      :value="todo.title"
       @input="(value) => { todo.title = value }"
       @blur="$emit(`doneEdit`, todo)"
       @enter="$emit(`doneEdit`, todo)"
@@ -53,7 +52,11 @@ So here's how the markup will look.
   </div>
 ```
 
+Let's quickly walk through each line.
 
+1. We have two different Textfield variants. This is the one called "edit". 
+2. Set the value property of our Textfield to the value found in the `todo.title`. Notice the `:` before the property that is Vue's shorthand for `v-bind`.
+3. 
 
 
  
