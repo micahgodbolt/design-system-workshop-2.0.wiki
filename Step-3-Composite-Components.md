@@ -60,5 +60,22 @@ Let's quickly walk through each line.
 4. On both blur and enter we'll emit `doneEdit` that "editing is completed", and we'll pass the new todo
 5. Our delete button will emit that we'd like to `removeTodo` and includes a copy of the todo to be removed
 
- 
+## Styles in Composite Components
 
+Since we're using primitive controls to build up this composite, we aren't going to need many styles. As a rule, I try to avoid writing styles in the parent that change anything other than layout or visibility. 
+
+```scss
+.TodoItem {
+  display: flex;
+  .delete {
+    display: none;
+  }
+  &:hover {
+    .delete {
+      display: block;
+    }
+  }
+}
+```
+
+No need for floats here! Just one display `flex` and some hide/show on hover for the button, and we're done.  
