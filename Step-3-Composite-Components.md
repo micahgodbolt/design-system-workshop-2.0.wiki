@@ -30,9 +30,9 @@ You'll notice we have a single prop being passed into this component, a singular
 Here are things we know a Todo should be able to do.
 
 1. Render a todo item that includes a todo title
-2. Inform the parent when new text has been entered
-3. Indicate when editing has finished
-4. Signal that the todo wants to be delted
+2. Modify the title contained in that todo
+3. Emit that editing is finished (passing the updated todo)
+4. Signal that it would like to be deleted
 
 Note that none of these callbacks/emits actually DO anything. They just tell the parent that they want something to happen, and the parent can decide how to achieve that goal.
 
@@ -56,8 +56,9 @@ Let's quickly walk through each line.
 
 1. We have two different Textfield variants. This is the one called "edit". 
 2. Set the value property of our Textfield to the value found in the `todo.title`. Notice the `:` before the property that is Vue's shorthand for `v-bind`.
-3. 
-
+3. On new input, we'll change the value of the `todo.title` to whatever the new value is 
+4. On both blur and enter we'll emit `doneEdit` that "editing is completed", and we'll pass the new todo
+5. Our delete button will emit that we'd like to `removeTodo` and includes a copy of the todo to be removed
 
  
 
