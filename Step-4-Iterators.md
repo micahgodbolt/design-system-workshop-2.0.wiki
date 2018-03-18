@@ -33,8 +33,17 @@ All iterators need some sort of loop, and Vue provides us with a very nice one i
 
 `v-for` will loop through the `data` array and for each `item` in that array it will render `<li :key="item.id`>` along with anything inside that tag. 
 
+Knowing that our todo list will be...a list of todos, we could drop our TodoItem into the `<li>` and be done with it. But that obviously changes this from a `List` component to a `TodoItemList` component, which is __far__ less useful. So how do we create a general purpose List component? The answer is Slots.
+
 ### The Slots
 
-Knowing that our todo list
-Template
+Slots are like little templates inside of our template. They provide a "slot" to put markup into, and specify what data is available to that markup. A template can have many slots (think header, body, footer), and they don't need to be used in a for loops, but when they are, they become really powerful!
+
+```
+<slot name="item" :item="item" />
+```
+
+The syntax is pretty straight forward. We name our slot whatever we like so we can reference it later, and then we pass in the `item` so that whatever markup we place in the slot will have access.
+
+### Continued In Exercise...
 
