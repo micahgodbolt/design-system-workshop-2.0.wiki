@@ -1,10 +1,10 @@
 - [Getting Started](Getting-Started)
 1. Dumb Components
-  - [Demo](Step-1---Dumb-Components)
-  - [Exercise](Step-1-Exercise)
+    - [Demo](Step-1---Dumb-Components)
+    - [Exercise](Step-1-Exercise)
 2. Smart Components
-  - [Demo](Step-2---Smart-Components)
-  - [Exercise](Step-2---Exercise)
+    - [Demo](Step-2---Smart-Components)
+    - [Exercise](Step-2---Exercise)
 3. Composite Components
     - [Demo](Step-3-Composite-Components)
 4. Iterators
