@@ -1,7 +1,7 @@
 [Getting Started](Getting-Started)
 1. Dumb Components
-    - [Demo](Dumb-Components-Demo)
-    - [Exercise](Dumb-Components-Exercise)
+    - [Demo](Dumb-Component-Demo)
+    - [Exercise](Dumb-Component-Exercise)
 2. Smart Components
     - [Demo](Smart-Component-Demo)
     - [Exercise](Smart-Component-Exercise)
