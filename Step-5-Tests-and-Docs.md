@@ -32,7 +32,7 @@ This addition is really helpful when originally creating the component, or debug
 
 ## Screener.io
 
-[Screener](https://screener.io/) is a company that provides visual regression testing services, and their product integrates beautifully with Storybook. If you stories written for your components, you already have everything you'd need to run Screener tests on them. 
+[Screener](https://screener.io/) is a service that provides visual regression testing, and their product integrates beautifully with Storybook. If you stories written for your components, you already have everything you'd need to run Screener tests on them. 
 
 Screener also offers a [set of APIs](https://screener.io/v2/docs/test-interactions) that allow you to interact with the rendered components so that you can visually test various states such as hover, click, or text input. These tests can also be applied as a decorator, which means that every component in that story will run the same tests.
 
