@@ -1,1 +1,4 @@
-They add tests, knobs, actions for button. Hermon?
+- Update Button component
+- Replace the "button" text with a `text()` knob
+- Add "click" method using action, and assign the method to the Button's `@click` handler
+- Add a default, hover and pressed snapshot for Screener. Crop all tests to the button.
