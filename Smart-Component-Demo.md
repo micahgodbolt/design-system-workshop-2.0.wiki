@@ -1,4 +1,4 @@
-A smart component is one that more than simply render markup to the page. A smart component may contain internal state such as `isOpen` or `isSelected` that can be modified by interacting with the component. It may also contain event handlers that perform specified functions whenever that event occurs. This could be a response to a keystroke, click, mouseenter/leave (interactive event), or upon load, render, or update, often called non-interactive event, or lifecycle. 
+A smart component is one that does more than simply render markup to the page. A smart component may contain internal state such as `isOpen` or `isSelected` that can be modified by interacting with the component. It may also contain event handlers that perform specified functions whenever that event occurs. This could be a response to a keystroke, click, mouseenter/leave (interactive event), or upon load, render, or update, often called non-interactive event, or lifecycle. 
 
 ## Building our First Smart Component
 
