@@ -1,16 +1,16 @@
 - [Getting Started](Getting-Started)
-- Step 1
-  - [Dumb Components](Step-1---Dumb-Components)
+- Step 1 - Dumb Components
+  - [Demo](Step-1---Dumb-Components)
   - [Exercise](Step-1-Exercise)
-- Step 2
-  - [Smart Components](Step-2---Smart-Components)
+- Step 2 - Smart Components
+  - [Demo](Step-2---Smart-Components)
   - [Exercise](Step-2---Exercise)
-- Step 3
-    - [Composite Components](Step-3-Composite-Components)
-- Step 4
-    - [Iterators](Step-4-Iterators)
+- Step 3 - Composite Components
+    - [Demo](Step-3-Composite-Components)
+- Step 4 - Iterators
+    - [Demo](Step-4-Iterators)
     - [Exercise](Step-4-Exercise)
-- Step 5
-    - [Tests & Docs](Step-5-Tests-and-Docs)
+- Step 5 - Tests & Docs
+    - [Demo](Step-5-Tests-and-Docs)
     - [Exercise](Step-5-Exercise)
 
