@@ -1,3 +1,4 @@
+- `$ git checkout 05-exercise`
 - Update Button component
 - Replace the "button" text with a `text()` knob
 - Add "click" method using action, and assign the method to the Button's `@click` handler
