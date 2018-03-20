@@ -1,3 +1,4 @@
+- `$ git checkout 02-exercise`
 - Scaffold a Button component
 - Add an `<button>` tag with class of `Button` to the template
 - Add a click event handler and emit a `click` event.
