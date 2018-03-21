@@ -31,6 +31,7 @@ Due to a bug on my Rush setup please do the following
 npm install -g @microsoft/rush
 rush generate --force
 ```
+Then you will be able to install and start 
 
 ```bash
   $ npm install
