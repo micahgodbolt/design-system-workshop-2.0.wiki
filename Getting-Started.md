@@ -24,6 +24,21 @@
   $ npm start
 ```
 
+
+## Follow Along with Demo
+
+```bash
+  $ git checkout 01-demo
+```
+
+## Check Out Exercise Code
+
+```bash
+  $ git checkout 01-exercise
+```
+
+
+
 ## Vue Resources
 
 [Vue Website](https://vuejs.org/)
