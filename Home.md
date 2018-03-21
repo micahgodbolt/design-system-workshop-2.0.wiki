@@ -1,4 +1,6 @@
-# Planning and a quick Vue primer
+# Welcome to the Design System Workshop
+
+With [Micah Godbolt](http://twitter.com/micahgodbolt)
 
 ## Tools we used to get set up
 - [Vue CLI](https://github.com/vuejs/vue-cli)
