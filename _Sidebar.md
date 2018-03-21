@@ -1,4 +1,3 @@
-[Getting Started](Getting-Started)
 1. Dumb Components
     - [Demo](Dumb-Component-Demo)
     - [Exercise](Dumb-Component-Exercise)
