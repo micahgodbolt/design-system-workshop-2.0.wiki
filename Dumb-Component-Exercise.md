@@ -1,5 +1,5 @@
 - `$ git checkout 01-exercise`
-- Scaffold a Title component
+- Scaffold a Title component with `npm run scaffold Title`
 - Add an H1 tag to the template
 - Either place a `<slot/>` tag between the H1 tags, or add a text prop and place `{{text}}` between the H1s
 - The Title's color will be `primary`, font-size 4, and text is centered
