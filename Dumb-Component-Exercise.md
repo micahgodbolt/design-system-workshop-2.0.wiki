@@ -5,3 +5,4 @@
 - The Title's color will be `primary`, font-size 4, and text is centered
 - Add the Title component to App.vue as `myTitle`, register the component in `components` object
 - Replace the H1 with our Title component and pass in the text `Todo App` however you have it designed
+- Open up Storybook at `localhost:6006` and the application at `localhost:8080`
