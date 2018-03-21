@@ -2,6 +2,8 @@
 
 With [Micah Godbolt](http://twitter.com/micahgodbolt)
 
+Pick up [Front-end Architecture for Design Systems on Amazon](http://fea.pub)
+
 ## Tools we used to get set up
 - [Vue CLI](https://github.com/vuejs/vue-cli)
 - [Storybook](https://github.com/storybooks/storybook)
