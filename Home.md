@@ -30,7 +30,7 @@ With [Micah Godbolt](http://twitter.com/micahgodbolt)
 ## Follow Along with Demo
 
 ```bash
-  $ git checkout 01-demo
+  $ git checkout 01-start
 ```
 
 ## Check Out Exercise Code
