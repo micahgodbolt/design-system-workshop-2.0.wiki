@@ -41,7 +41,7 @@
 
 ## Vue Resources
 
-[Vue Website](https://vuejs.org/)
-[CSS Tricks Vue Tutorial](https://css-tricks.com/guides/vue/)
+- [Vue Website](https://vuejs.org/)
+- [CSS Tricks Vue Tutorial](https://css-tricks.com/guides/vue/)
 
 
