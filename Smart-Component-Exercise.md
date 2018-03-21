@@ -1,5 +1,5 @@
 - `$ git checkout 02-exercise`
-- Scaffold a Button component
+- Scaffold a Button component `npm run scaffold Button`
 - Add an `<button>` tag with class of `Button` to the template
 - Add a click event handler and emit a `click` event.
 - Add the following styles
