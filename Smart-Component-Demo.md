@@ -59,13 +59,13 @@ Since we haven't tackled our `TodoItem` component yet, we'll just use this Textf
 Start with importing the component:
 
 ```js
-import myTextfield from 'design-system/src/components/Textfield/Textfield.vue';
+import Textfield from 'design-system/src/components/Textfield/Textfield.vue';
 ```
 Then once you add it to the "components" object, we can use it in our App.vue template.
 
 ```vue
 <header>
-  <my-textfield
+  <Textfield
     variant="new"
     placeholder="What needs to be done?"
     :value="newTodo"
@@ -75,7 +75,6 @@ Then once you add it to the "components" object, we can use it in our App.vue te
 </header>
 ```
 
-> Note that we can use `<my-textfield />` and `<myTextfield/>` interchangeably in Vue. 
 
 - Variant and placeholder are pretty straight forward, we're just passing strings down to our Textfield.
 - `:value="newTodo"` - This completes our Textfield being a "controlled" component as the actual value in the `<input />` at any given time is actually determined by value stored in "newTodo". This gives us an easy way to clear out the input by simply setting the `newTodo` variable to `""`. 
