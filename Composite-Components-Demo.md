@@ -14,11 +14,11 @@ Why don't we just stick with primitive controls and never worry about combining 
 After starting with our obligatory `$ npm run scaffold TodoItem` we can start pulling in the components that we are going to be combining. This is a pretty simple composite, but now that we've established it, we can continue to improve it over time as we add more functionality.
 
 ```js
-import myButton from "../Button/Button.vue";
-import myTextfield from "../Textfield/Textfield.vue";
+import Button from "../Button/Button.vue";
+import Textfield from "../Textfield/Textfield.vue";
 
 export default {
-  components: {myButton, myTextfield},
+  components: {Button, Textfield},
   props: ['todo']
 };
 ```
@@ -41,14 +41,14 @@ So here's how the markup will look.
 
 ```vue
   <div class="TodoItem">
-    <myTextfield
+    <Textfield
       variant="edit"
       :value="todo.title"
       @input="(value) => { todo.title = value }"
       @blur="$emit(`doneEdit`, todo)"
       @enter="$emit(`doneEdit`, todo)"
     />
-    <myButton class="delete" @click="$emit(`removeTodo`, todo)">×</myButton>
+    <Button class="delete" @click="$emit(`removeTodo`, todo)">×</Button>
   </div>
 ```
 
