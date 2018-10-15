@@ -7,7 +7,7 @@ Have you ever gotten a design that's 3 columns, with each column containing an i
 Knobs has a pretty simple interface, and lets you replace static text, numbers, booleans and other values with short functions. The functions look like `text('Knob Name', 'Default Value)` and with no other work allow the Storybook viewer to change the text used in your example.
 
 ```vue
-<my-textfield 
+<Textfield 
   placeholder="${text('placeholder', 'Put text in here')}" 
 />
 ```
@@ -18,7 +18,7 @@ Interactive components do much more than just render some visual markup, they ha
 
 ```vue
      template: `
-      <my-textfield 
+      <Textfield 
         @input="input"
       />`,
     methods: {
