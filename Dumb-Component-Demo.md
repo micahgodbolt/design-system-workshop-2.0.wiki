@@ -77,16 +77,16 @@ Now that we have a component, lets add it to our application.
 Back in `App.vue` we first need to import our new component:
 
 ```
-import myLink from "design-system/src/components/Link/Link.vue";
+import Link from "design-system/src/components/Link/Link.vue";
 ```
 
-You'll notice I'm importing the link as `myLink`. This name-spacing is done to make sure that none of our components conflict with default HTML elements. You can include this name-spacing into your folder and filenames as well if you prefer, but I prefer to let our Link simply be called Link.
+You'll notice I'm importing the link as `Link`. This name-spacing is done to make sure that none of our components conflict with default HTML elements. You can include this name-spacing into your folder and filenames as well if you prefer, but I prefer to let our Link simply be called Link.
 
 Next we need to update the component object in our App.vue (it's just one big Vue Single File Component after all).
 
 ```
 components: {
-  myLink
+  Link
 }
 ```
 
@@ -96,8 +96,8 @@ Lastly we can add our component into the template footer tag!
 <p>Frontend Masters</p>
 <p>Design System Workshop</p>
 <p>With Micah Godbolt</p>
-<p><myLink href="https://twitter.com/micahgodbolt"> @micahgodbolt </myLink></p>
-<p><myLink href="https://github.com/micahgodbolt/design-system-workshop-2.0"> Github </myLink></p>
+<p><Link href="https://twitter.com/micahgodbolt"> @micahgodbolt </Link></p>
+<p><Link href="https://github.com/micahgodbolt/design-system-workshop-2.0"> Github </Link></p>
 ```
 
 We'll eventually turn this into a component, but for now this demonstrates the full process of creating a component and seeing it rendered in our app.
