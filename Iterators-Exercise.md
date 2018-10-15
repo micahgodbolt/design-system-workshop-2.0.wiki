@@ -4,7 +4,7 @@ Now that we have a List component, we can start using it in our application to r
 
 `$ git checkout 04-exercise`
 
-1. Add a `<my-list>` component inside of the `<main>` tag.
+1. Add a `<List` component inside of the `<main>` tag.
 2. Pass the `todos` in as the `data` prop.
 3. Insert a `<template>` tag with `slot` of "item" (this matches the "name" of the slot we just made)
 4. Set the `slot-scope` prop to `{item}`. We could also set it to simply `props` and then access the item as `props.item`. 
