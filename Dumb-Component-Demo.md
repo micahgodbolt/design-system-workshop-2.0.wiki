@@ -16,7 +16,8 @@ A Vue file is unique in that it contains everything your component needs to exis
 ### Template Tag
 Inside of the template tags we'll add the following Vue flavored template.
 
-```
+
+```vue
 <a class="Link" :href="href"> <slot/> </a>
 ```
 
@@ -24,7 +25,9 @@ The convention we're using is to capitalize the component name anywhere that it 
 
 The next thing to note is the `:` before the `href`. This is the [shorthand notation](https://vuejs.org/v2/guide/syntax.html#Shorthands) for `v-bind`. This symbol signifies that the following attribute will be getting its value from a computed value, in this case the variable `href`.
 
-Lastly the `<slot/>` element denotes the placeholder of where the child content of our Link component will be rendered. Therefore `<Link>Hello</Link>` will yield `<a class="Link">Hello</a>`. You could also pass the Link text through as a property.
+Lastly the `<slot/>` element denotes the placeholder of where the child content of our Link component will be rendered. Therefore `<Link>Hello</Link>` will yield `<a class="Link">Hello</a>`. 
+
+You could also pass the Link text through as a property, like below.
 
 ```vue
 <template>
@@ -33,7 +36,7 @@ Lastly the `<slot/>` element denotes the placeholder of where the child content 
 ```
 
 ```vue
-<Link text="Hello" />
+<Link text="Hello" href="#"/>
 ```
 ### Script Tag
 Jump down to the script tag and we can tell this component what type of data to expect.
