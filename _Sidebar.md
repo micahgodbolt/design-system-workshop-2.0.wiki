@@ -1,4 +1,5 @@
-[Our Project](Our-Project)
+[The Design](The-Design)
+[The Framework](The-Framework)
 
 1. Dumb Components
     - [Demo](Dumb-Component-Demo)
