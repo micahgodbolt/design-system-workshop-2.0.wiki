@@ -9,6 +9,7 @@ $ npm start
 Open `Example.stories.js` and pass some props into our Example component. On line 20 add the text and testing prop. 
 
 ```vue
+<!-- Example.stories.js -->
 <Example text="Hello" :testing="[1,2,3]" > </Example>
 ```
 Notice that the `testing` prop is prefixed with a colon. Vue assumes all attribute values are strings unless you prefix the attribute with `v-bind:`, or the shortcut for v-bind, `:`. This tells Vue to look at [1,2,3] as an array rather than a string of brackets, commas and numbers.
@@ -18,6 +19,7 @@ Notice that the `testing` prop is prefixed with a colon. Vue assumes all attribu
 First thing we need to do is tell our component which attributes we care about. We do this by adding the attribute name string to our `props` array.
 
 ```vue
+<!-- Example.vue -->
 <script>
 export default {
   components:{},
@@ -32,6 +34,7 @@ Now that these props have been pulled into our component we can use the string `
 To pass strings from our component into the HTML template we use the common convention of wrapping the variable name with brackets.
 
 ```vue
+<!-- Example.vue -->
 <template>
   <div>
     {{text}}
@@ -42,6 +45,7 @@ To pass strings from our component into the HTML template we use the common conv
 We can also use our props to perform logic inside of our template
 
 ```html
+<!-- Example.vue -->
 <template>
   <div>
     {{text}} <span v-if="text=='Hello'"> World </span>
@@ -55,6 +59,7 @@ Vue uses logic directives placed directly onto our HTML elements. If we only wan
 If we are given a prop that contains more than one value, we often want to iterate through all of those values. To do this we can use the `v-for` directive. Similar to `v-if` directive, we place `v-for` directly on the element we want to affect.
 
 ```vue
+<!-- Example.vue -->
 <template>
   <div> 
     <ul>
@@ -66,6 +71,7 @@ If we are given a prop that contains more than one value, we often want to itera
 This `value in items` syntax is a pretty common and means that during each loop we'll take the value from `testing` and assign it to the `value` variable. If we wanted to grab the actual key along with the value, we can do the following:
 
 ```vue
+<!-- Example.vue -->
 <template>
   <div> 
     <ul>
@@ -80,6 +86,7 @@ This `value in items` syntax is a pretty common and means that during each loop 
 We often use lists for their semantic nature...not their default styles. If we want to get rid of the default list styles, we can add that css to the style tag below.
 
 ```vue
+<!-- Example.vue -->
 <style lang="scss" scoped>
 li {
   list-style: none;
@@ -97,6 +104,7 @@ But won't that change every list in your entire application? Fortunately the ans
 Open App.vue then import our Example component and add it to our "components" list.
 
 ```vue
+<!-- App.vue -->
 <script>
   import Example from './components/Example/Example.vue';
 
