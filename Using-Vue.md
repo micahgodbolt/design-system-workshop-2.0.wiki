@@ -46,4 +46,38 @@ Vue uses logic directives placed directly onto our HTML elements. If we only wan
 
 ## Looping through data
 
-If we are given a prop that contains more than one value, we often want to iterate through all of those values. To do this we can use the `v-for` directive. Similar to `v-if` directive, we place
+If we are given a prop that contains more than one value, we often want to iterate through all of those values. To do this we can use the `v-for` directive. Similar to `v-if` directive, we place `v-for` directly on the element we want to affect.
+
+```vue
+<ul>
+  <li v-for="value in testing" :key="value"> Testing {{value}} </li>
+</ul>
+``` 
+This `value in items` syntax is a pretty common and means that during each loop we'll take the value from `testing` and assign it to the `value` variable. If we wanted to grab the actual key along with the value, we can do the following:
+
+```vue
+<ul>
+  <li v-for="(value, key) in testing" :key="key"> Testing {{value}} </li>
+</ul>
+```
+
+## Applying styles
+
+We often use lists for their semantic nature...not their default styles. If we want to get rid of the default list styles, we can add that css to the style tag below.
+
+```vue
+<style lang="scss" scoped>
+li {
+  list-style: none;
+}
+</style>
+```
+
+But won't that change every list in your entire application? Fortunately the answer is no! Vue ships with scoped styles right out of the box. This means that our `li` style and all of our `<li>` tags are appended with a hash unique to this component
+
+![image](https://user-images.githubusercontent.com/1434956/47132282-f2112e00-d257-11e8-8fad-982074e76c2b.png)
+
+
+## Pulling our component into our app
+
+Open App.vue and import our Example component. 
