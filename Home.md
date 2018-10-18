@@ -23,6 +23,7 @@ Pick up [Front-end Architecture for Design Systems on Amazon](http://fea.pub)
 ```bash
   $ git clone https://github.com/micahgodbolt/design-system-workshop-2.0.git
   $ cd design-system-workshop-2.0
+  $ git fetch
 ```
 
 ```bash
@@ -31,16 +32,10 @@ Pick up [Front-end Architecture for Design Systems on Amazon](http://fea.pub)
 ```
 
 
-## Follow Along with Demo
+## Jump to finished Vue intro
 
 ```bash
-  $ git checkout 01-start
-```
-
-## Check Out Exercise Code
-
-```bash
-  $ git checkout 01-exercise
+$ git checkout 00-intro
 ```
 
 
