@@ -1,6 +1,6 @@
-- [The Design](The-Design)
-- [The Framework](The-Framework)
-
+0. Introduction
+    - [The Design](The-Design)
+    - [The Framework](The-Framework)
 1. Dumb Components
     - [Demo](Dumb-Component-Demo)
     - [Exercise](Dumb-Component-Exercise)
