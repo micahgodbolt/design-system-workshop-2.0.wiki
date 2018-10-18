@@ -17,11 +17,13 @@ Notice that the `testing` prop is prefixed with a colon. Vue assumes all attribu
 
 First thing we need to do is tell our component which attributes we care about. We do this by adding the attribute name string to our `props` array.
 
-```js
+```vue
+<script>
 export default {
   components:{},
   props: ["text", "testing"]
 };
+</script>
 ```
 Now that these props have been pulled into our component we can use the string `text` and the array `testing` in the template above.
 
@@ -29,18 +31,22 @@ Now that these props have been pulled into our component we can use the string `
 
 To pass strings from our component into the HTML template we use the common convention of wrapping the variable name with brackets.
 
-```html
-<div>
-  {{text}}
-</div>
+```vue
+<template>
+  <div>
+    {{text}}
+  </div>
+</template>
 ```
 
 We can also use our props to perform logic inside of our template
 
 ```html
-<div>
-  {{text}} <span v-if="text=='Hello'"> World </span>
-</div>
+<template>
+  <div>
+    {{text}} <span v-if="text=='Hello'"> World </span>
+  </div>
+</template>
 ```
 Vue uses logic directives placed directly onto our HTML elements. If we only want to render this "World" span if the previous text is equal to "Hello", we add the `v-if` directive onto that span. If the result of that test if false the entire span will be excluded from the page.
 
@@ -49,16 +55,24 @@ Vue uses logic directives placed directly onto our HTML elements. If we only wan
 If we are given a prop that contains more than one value, we often want to iterate through all of those values. To do this we can use the `v-for` directive. Similar to `v-if` directive, we place `v-for` directly on the element we want to affect.
 
 ```vue
-<ul>
-  <li v-for="value in testing" :key="value"> Testing {{value}} </li>
-</ul>
+<template>
+  <div> 
+    <ul>
+      <li v-for="value in testing" :key="value"> Testing {{value}} </li>
+    </ul>
+  </div>
+</template>
 ``` 
 This `value in items` syntax is a pretty common and means that during each loop we'll take the value from `testing` and assign it to the `value` variable. If we wanted to grab the actual key along with the value, we can do the following:
 
 ```vue
-<ul>
-  <li v-for="(value, key) in testing" :key="key"> Testing {{value}} </li>
-</ul>
+<template>
+  <div> 
+    <ul>
+      <li v-for="(value, key) in testing" :key="key"> Testing {{value}} </li>
+    </ul>
+  </div>
+</template>
 ```
 
 ## Applying styles
