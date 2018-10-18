@@ -1,4 +1,4 @@
-Introduction
+- Introduction
     - [The Design](The-Design)
     - [The Framework](The-Framework)
 1. Dumb Components
