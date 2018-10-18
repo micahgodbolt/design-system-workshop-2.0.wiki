@@ -1,5 +1,5 @@
 0. Introduction
-    - [The Framework](The-Framework)
+    - [The Framework](Using-Vue)
     - [The Design](The-Design)
 1. Dumb Components
     - [Demo](Dumb-Component-Demo)
