@@ -80,4 +80,42 @@ But won't that change every list in your entire application? Fortunately the ans
 
 ## Pulling our component into our app
 
-Open App.vue and import our Example component. 
+Open App.vue then import our Example component and add it to our "components" list.
+
+```vue
+<script>
+  import Example from './components/Example/Example.vue';
+
+  export default {
+    name: "app",
+    components: {
+      Example
+    }
+  }
+</script>
+```
+
+Our App.vue is just another Vue component, so it has the exact same setup as our Example component. Template, Script and Style.
+
+### Using our component
+Just like we were able to use props passed into our example component, we are also able to render components passed into our App component. But this time, instead of wrapping them with brackets `{{}}`, we use them just like HTML elements.
+
+```vue
+<template>
+  <div id="app">
+    <Example text="Hello" :testing="[1,2,3]" />
+  </div>
+</template>
+```
+
+And since we aren't passing anything inside of the component, we can simply self close it and omit the closing tag.
+
+## Up next
+
+Now that we know the basics of Vue, lets commit this work and start talking about creating a design system!
+
+```
+$ git commit -am "Example component"
+$ git checkout 01-demo
+```
+
