@@ -1,3 +1,4 @@
+- [View the Final Sassdoc Docs](https://codepen.io/micahgodbolt/project/full/ALNqLJ/)
 - `$ git checkout 02-exercise`
 - Scaffold a Button component `npm run scaffold Button`
 - Add an `<button>` tag with class of `Button` to the template
